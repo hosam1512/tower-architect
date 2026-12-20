@@ -35,7 +35,7 @@
       🔥 <span id="streakCount">0</span>
     </div>
     <div id="streakToast" style="display:none; position:absolute; top:70px; left:50%; transform:translateX(-50%); background:rgba(255,140,60,0.15); border:1px solid rgba(255,140,60,0.5); border-radius:14px; padding:10px 18px; font-size:13px; color:#ffcf9c; font-weight:700; text-align:center; max-width:260px;"></div>
-    <div class="title">🏗️ Tower Architect</div>
+    <div class="title">🏗️ البرج</div>
     <div class="subtitle">ابنِ برجك... طابق فوق طابق، وكل ما تعلى بيبقى أحلى</div>
     <button class="btn" id="startBtn">ابدأ البناء</button>
     <button class="btnGhost" id="cityBtnStart">🏙️ مدينتي</button>
